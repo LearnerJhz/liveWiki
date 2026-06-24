@@ -1,0 +1,4 @@
+# Obsidian workspace state（每台机器各自的窗口布局，不该进 git）
+.obsidian/workspace*.json
+.obsidian/cache
+.DS_Store
