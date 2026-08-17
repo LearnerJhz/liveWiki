@@ -50,32 +50,7 @@ git config --global user.email "你的邮箱"
 
 ---
 
-## 二、一键搭建
-
-新建一个空文件夹，把脚本指过去即可：
-
-```bash
-# builder.sh 在 skill/liveWiki-builder/ 下
-./skill/liveWiki-builder/builder.sh ~/my-wiki
-```
-
-脚本做三件事（确定性产出，不依赖任何外部文件，换台机器也能跑）：
-
-1. 建好目录骨架（`inbox/` `craft/` `thoughts/` `logs/` `memory/` …）+ `.gitkeep`；
-2. 写入各级 `AGENTS.md` 与框架文件（内容内嵌在脚本里，逐字复刻）；
-3. 预置 `.obsidian/` 最小配置，并把本 skill 原样复制进 `<目标>/skill/`（自带
-   builder，可在任意机器上再生）。
-
-> 不传目录则默认建在 `./liveWiki`。
-
----
-
-## 三、收尾
-
-```bash
-cd ~/my-wiki
-git init && git add -A && git commit -m "init liveWiki framework"
-```
+## 二、用 Obsidian 打开
 
 然后：
 
@@ -87,7 +62,7 @@ git init && git add -A && git commit -m "init liveWiki framework"
 
 ---
 
-## 四、日常三个动词（搭好后由 `AGENTS.md` 驱动，这里只是速览）
+## 三、日常三个动词（由 `AGENTS.md` 驱动，这里只是速览）
 
 | 动词 | 触发 | 行为 |
 |-|-|-|
@@ -99,16 +74,6 @@ git init && git add -A && git commit -m "init liveWiki framework"
 是低摩擦捕获区，记录即可。细节见各目录下的 `AGENTS.md`。
 
 ---
-
-## 五、定制化（skill = 你的偏好层）
-
-`skill/liveWiki-builder/` 不只是 builder，它也是这套库的**定制化场景层**：把"用户偏好
-怎么用这套库"沉淀在这里，让任意 Agent 进来都按你的习惯走。
-
-- 已有：**低摩擦行写入**——一句话、一行即可入库，不强求结构（见 `thoughts/`、`todo.md`、
-  `logs/` 的单行写法）。
-- 待建（交给 Agent 发挥）：其他个性化工作流随用随加。把你反复出现的用法描述清楚，
-  让 Agent 把它固化进 `SKILL.md` / `templates.md`，下次自动复用。
 
 ## 实际操作示范
 直接在对话里说人话就行，比如：
